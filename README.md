@@ -39,8 +39,12 @@ If any Error, correct it in code and execute again
 
 Verify the generated waveform using Tabulation and Model Waveform
 
-PROGRAM:
+CALCULATION:
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/4a47cdcb-a3bf-4591-9120-74c921d4071a" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/01e8f220-d4de-4c1d-b154-6b385e130175" />
 
 OUTPUT:
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1a4e72c9-4842-40fb-b1a3-6d41089f200b" />
 
 RESULT:
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/aee8ee1d-8fdd-485c-9144-c7415433f09c" />
